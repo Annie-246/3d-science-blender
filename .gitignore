@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.blend1
+clean_scene.blend
+frames_raw/
+frames_final/
+previews/
+tracking.json
+*.mp4
